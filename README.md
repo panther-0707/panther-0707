@@ -5,6 +5,7 @@
 <div align="center">
 
   [![Profile Views](https://komarev.com/ghpvc/?username=panther-0707&color=blueviolet&style=for-the-badge)](https://github.com/panther-0707)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-khalid--uoe.vercel.app-3BAAFF?style=for-the-badge&logo=vercel&logoColor=white)](https://khalid-uoe.vercel.app/)
 
 </div>
 
