@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=3BAAFF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Khalid;Head+of+DevOps+%40+EUFS;Computer+Science+%40+Edinburgh+Uni;Security-Minded+Dev+Tooling" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=3000&pause=1000&color=3BAAFF&center=true&vCenter=true&width=680&lines=Hi+%F0%9F%91%8B+I'm+Khalid;Head+of+DevOps+%40+EUFS;Computer+Science+%40+Edinburgh+Uni;Security-Minded+Dev+Tooling" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -25,11 +25,11 @@ current_role:
     - FastAPI + AWS S3 service design
 
 recent_wins:
-  - "Fixed a YAML deserialisation RCE vulnerability 🔒"
+  - "Fixed a YAML deserialisation bug that allowed arbitrary code execution 🔒"
   - "Built a 180+ unit test pytest suite from zero coverage"
   - "Published gh-prompt-scan to PyPI + GitHub Marketplace"
   - "Finalist, openEuler Challenge Week Hackathon 2025 🏆"
-  - "FSUK 2026: 2x FS-AI category wins + first full ADS
+  - "EUFS at FSUK 2026: 2x FS-AI category wins + first full ADS
      scrutineering pass by a UK team 🚗"
 
 learning:
@@ -49,7 +49,7 @@ learning:
 ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Bash](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white)
 
 ### 🚀 Frameworks & Libraries
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
@@ -91,14 +91,14 @@ learning:
 - Lead the sub-team owning the team's developer platform: CLI tooling, GitLab CI/CD pipelines, and FastAPI/AWS S3 services
 
 **Software Engineering Intern, DevOps Sub-team** · June 2026 – Aug 2026
-- 🔍 Audited 3 Python repos (CLI, FastAPI, ROS 2) → 39-issue backlog, 19+ bugs fixed, including a critical YAML deserialisation RCE vulnerability
+- 🔍 Audited 3 Python repos (CLI, FastAPI, ROS 2) → 39-issue backlog, 19+ bugs fixed, including a YAML deserialisation vulnerability that allowed arbitrary code execution
 - 🧪 Built a pytest suite from scratch for a 13-module CLI monorepo: 180+ unit tests with `unittest.mock` and filesystem fixtures, catching 4 latent production bugs
 - 🛠️ Fixed a data-integrity bug in a REST DELETE endpoint — implemented synchronous deletion across AWS S3 (boto3) and PostgreSQL (SQLAlchemy) with partial-failure handling
 - 🚦 Root-caused shared GitLab CI/CD failures (dependency clashes, mypy resolution collisions, rosdep misconfig) and shipped an approved infra fix
 
 **Software Team Member, DevOps Sub-team** · Sept 2025 – May 2026
 - Contributed bug fixes, features, and CI/CD improvements via GitLab MRs + peer review
-- Part of the software behind FSUK 2026: 2x FS-AI category wins (Ansys Autonomous Design; Simulation Development) + first full ADS scrutineering pass by a UK team
+- Contributed to the software behind EUFS's FSUK 2026 results: 2x FS-AI category wins (Ansys Autonomous Design; Simulation Development) + first full ADS scrutineering pass by a UK team
 
 ---
 
@@ -106,44 +106,43 @@ learning:
 
 ### [miniLB](https://github.com/panther-0707/miniLB) — C++17, Boost.Asio, Redis, CMake, GoogleTest, Docker
 ⚖️ Multithreaded **HTTP/1.1 load balancer** and reverse proxy on an asynchronous Boost.Asio event loop, using **Redis** for response caching and rate limiting.
+- 🤖 **My part:** wrote the spec and engineering rules, then reviewed and merged the pull requests. An AI coding agent (Claude) wrote the first version of the code
 - Spreads traffic with round robin, least connections or weighted balancing; health checks remove failed backends and requests are retried elsewhere 🔁
 - Rate-limits clients and serves cached responses from Redis, and keeps serving if Redis goes down
-- 🧪 107 unit tests + 25 integration tests against real backend and Redis processes, run under ThreadSanitizer and AddressSanitizer in GitHub Actions CI
+- 🧪 183 unit tests + 73 integration tests against real backend and Redis processes, run under ThreadSanitizer and AddressSanitizer in GitHub Actions CI
 - 📐 [Architecture and design decisions](https://github.com/panther-0707/miniLB#architecture)
 
-### [gh-prompt-scan](https://github.com/panther-0707) — Python, Click, PyYAML, pytest, GitHub Actions
-Open-source static analysis tool detecting **prompt injection vulnerabilities** in AI-integrated GitHub Actions pipelines, based on 2026 NUS/ByteDance security research.
+### [gh-prompt-scan](https://github.com/panther-0707/gh-prompt-scan) — Python, Click, PyYAML, pytest, GitHub Actions
+Open-source static analysis tool detecting **prompt injection vulnerabilities** in AI-integrated GitHub Actions pipelines, based on the [Heimdallr paper](https://arxiv.org/abs/2605.05969) (NUS and ByteDance, 2026).
 - Cross-step taint analysis tracing attacker-controlled GitHub event data to LLM prompts & shell sinks — detects 4 threat vectors
-- 📦 Published on **PyPI** (`pip install gh-prompt-scan`) and the **GitHub Actions Marketplace**
-
+- 📦 Published on [**PyPI**](https://pypi.org/project/gh-prompt-scan/) (`pip install gh-prompt-scan`) and the **GitHub Actions Marketplace** ([action repo](https://github.com/panther-0707/gh-prompt-scan-action))
 
 ### [Adventure Maps](https://github.com/panther-0707/Adventure-Maps) — Python, FastAPI, React, MapLibre GL, OpenRouteService
-🧭 Time-budgeted walking navigation app that answers *"what's the nicest way, given the time I've got?"* instead of *"what's the fastest?"* Built at the **AI Hackathon, October 2026**.
+🧭 Time-budgeted walking navigation app that answers *"what's the nicest way, given the time I've got?"* instead of *"what's the fastest?"* Built in one day with a teammate, with some help from Claude, at the **AI Hackathon, October 2026**.
 - Plans scenic walking routes that detour past street art, viewpoints, parks, history and coffee while still arriving on time ⏱️
-- Scores places from OpenStreetMap data (Overpass, with ORS and Wikipedia fallbacks), then picks stops by value per extra second of walking using a **VROOM** solver
+- Scores places from OpenStreetMap data (Overpass, with ORS and Wikipedia fallbacks), picks stops with the **VROOM** solver, then fills spare time with the stops worth the most per extra second of walking
 - Validates every route against real routing engines (OpenRouteService → OSRM), adding or dropping stops until the walk fits the time budget 🗺️
 - 🌐 [Live demo](https://adventure-maps.vercel.app/)
 
-### Samantha – AI Terminal Assistant — Python, Docker, openEuler Linux, LLM APIs
+### [Samantha – AI Terminal Assistant](https://github.com/compsoc-oe-week/track1_CodersBlue) — Python, Docker, openEuler Linux, LLM APIs
 - 🏆 Led a 5-person team to the **final of the openEuler Challenge Week Hackathon 2025**
-- Built a natural-language-to-JSON planning pipeline (pronoun resolution, typo self-correction, content-aware file search) powered by Qwen3-Coder-480B
-- Safety-first execution engine with previews/confirmations — 95% success rate on multi-step commands
+- 🤖 **My part:** planned the work, reviewed and merged the pull requests, and handled the demo and final submission. An AI coding agent (Google Jules) wrote most of the code, and teammates added the Docker setup and typo handling
+- Natural-language-to-JSON planning pipeline (pronoun resolution, typo self-correction, content-aware file search) powered by Qwen3-Coder-480B
+- Safety-first execution engine with previews and confirmations before destructive commands
 
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=panther-0707&theme=tokyonight&hide_border=true&background=0D1117&stroke=0D1117&ring=3BAAFF&fire=FF6D00&currStreakLabel=3BAAFF" alt="GitHub Streak Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=panther-0707&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3BAAFF&icon_color=3BAAFF&text_color=FFFFFF" alt="GitHub Stats"/>
+  <img width="49%" src="https://streak-stats.demolab.com/?user=panther-0707&theme=tokyonight&hide_border=true&background=0D1117&stroke=0D1117&ring=3BAAFF&fire=FF6D00&currStreakLabel=3BAAFF" alt="GitHub Streak Stats"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=panther-0707&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3BAAFF&icon_color=3BAAFF&text_color=FFFFFF" alt="GitHub Stats"/>
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=panther-0707&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3BAAFF&text_color=FFFFFF&layout=compact" alt="Top Languages"/>
-  <img width="49%" src="https://github-contributor-stats.vercel.app/api?username=panther-0707&limit=5&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3BAAFF&text_color=FFFFFF&combine_all_yearly_contributions=true" alt="Top Contributed Repos"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=panther-0707&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3BAAFF&text_color=FFFFFF&layout=compact" alt="Top Languages"/>
+  <img width="49%" src="https://github-contribution-card.vercel.app/api?username=panther-0707&limit=5&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3BAAFF&text_color=FFFFFF&combine_all_yearly_contributions=true" alt="Top Contributed Repos"/>
 </div>
-
-
 
 ---
 
